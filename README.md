@@ -7,7 +7,7 @@ are worth real points.
 
 ## Play
 
-Open **`index.html`** in any modern browser. That's it.
+Open **`game/index.html`** in any modern browser. That's it.
 
 No build step, no server, no dependencies, no external assets, no network
 requests. The artwork, CSS, and JavaScript all live in that one file, so the
